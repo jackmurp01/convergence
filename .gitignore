@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime artifacts
+runs/
+status/
+display/
+signals/
+run_goal.txt
+
+# Generated bat launchers
+_cvg_*.bat

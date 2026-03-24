@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "ping-pong-protocol"
+version = "0.1.0"
+description = "Multi-agent debate system where two LLMs collaborate via structured turn-based exchange"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.30.0",
+    "anthropic>=0.28.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+ppp = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ppp*"]
